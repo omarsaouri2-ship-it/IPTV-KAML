@@ -1,6 +1,37 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwnZY_2UDXzjle6JEnKKKY0SLKFjOtTsfn5Lb20yX77C0CKzr3" group-title="Movies", The Marshals
-#EXTGRP:Movies
-#KODIPROP:inputstream=inputstream.adaptive
-#EXTINF:-1 tvg-logo="https://i.ibb.co/m6Vk7mD/movie-poster.jpg" group-title="أفلام" tvg-type="movie", The Marshals
-https://p.10020.workers.dev/afc7d47f/zgIiaBSbD1Hk45ZmAUTCCTsDpVFGgpiOnRhtF90jzvlgVN9a0FiyfEqI1UUEArg_OWqFuod-WTHuUl9ynf6O-OWQOd2GNT2vBYnzOduq1Onz1Bg-fY620z2arWUvOEoX2VhzvlOOfB1xwgGebq6TypzwiPOgf-Gypg6xTaXUiglkFYAHxUhPelrDw8IKa-Glz59yhpVyc3BnOCf71idl5bEUYsYjDPqevCcV90wTlXT4OsRk4VMU3DmpxyF8NCWCd1AcaQkEDRF7B6UHD2jr3_66FJ-J4X-h1xeVtweYRzK9j0FUMhGJfxc-7UG5oaf_AQShWfVXXnBF9tX20F1tTMiWXvUQqVyQvRcueLF_Be6Fb5EchL5u9em5jAGIhmkAmDqSQD-P7Zufn3AUX_avZw.m3u8
+
+# --- القنوات (Channels) ---
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/Arabic_News_Logo.png" group-title="Channels",قناة الأخبار العربية
+http://example.com/live/stream1.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/716/716429.png" group-title="Channels",قناة الرياضة مباشر
+http://example.com/live/stream2.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/2626/2626288.png" group-title="Channels",قناة الأطفال والكرتون
+http://example.com/live/stream3.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3074/3074058.png" group-title="Channels",قناة الطبخ والمنزل
+http://example.com/live/stream4.m3u8
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" group-title="Channels",قناة الوثائقيات
+http://example.com/live/stream5.m3u8
+
+# --- الأفلام (Movies) ---
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/movie1.jpg" group-title="Movies",فيلم الخيال العلمي
+http://example.com/movies/scifi_movie.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/movie2.jpg" group-title="Movies",فيلم الدراما والغموض
+http://example.com/movies/drama_movie.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/movie3.jpg" group-title="Movies",فيلم الأكشن المثير
+http://example.com/movies/action_movie.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/movie4.jpg" group-title="Movies",فيلم الكوميديا العائلي
+http://example.com/movies/comedy_movie.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/movie5.jpg" group-title="Movies",فيلم الرعب والتشويق
+http://example.com/movies/horror_movie.mp4
+
+# --- المسلسلات (Series) ---
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3418/3418886.png" group-title="Series",مسلسل الجريمة - الحلقة 1
+http://example.com/series/crime_s1_e1.mp4
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3418/3418886.png" group-title="Series",مسلسل التاريخ - الحلقة 1
+http://example.com/series/history_s1_e1.mp4
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3418/3418886.png" group-title="Series",مسلسل الرومانسية - الحلقة 1
+http://example.com/series/romance_s1_e1.mp4
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3418/3418886.png" group-title="Series",مسلسل الطبي - الحلقة 1
+http://example.com/series/medical_s1_e1.mp4
+#EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/512/3418/3418886.png" group-title="Series",مسلسل الفنتازيا - الحلقة 1
+http://example.com/series/fantasy_s1_e1.mp4
